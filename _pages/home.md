@@ -50,7 +50,7 @@ feature_row:
     <li><b> {{ news.date | date: "%y/%m" }} </b> - {{ news.content | markdownify  | remove: "<p>" | remove: "</p>"}} </li>
   {% endfor %}
   </ul>
-  <a href="#" onclick="hideBlock('short_news'); showBlock('long_news'); return false;" class="btn btn--primary">Show more</a>
+  <a href="#" onclick="document.getElementById('short_news').style.display='none'; document.getElementById('long_news').style.display='block'; return false;" class="btn btn--primary">Show more</a>
 </div>
 
 <div id='long_news' style="display: none;">
@@ -60,5 +60,5 @@ feature_row:
     <li><b> {{ news.date | date: "%y/%m" }} </b> - {{ news.content | markdownify  | remove: "<p>" | remove: "</p>"}} </li>
   {% endfor %}
   </ul>
-  <a href="#" onclick="hideBlock('long_news'); showBlock('short_news'); return false;" class="btn btn--primary">Show less</a>
+  <a href="#" onclick="document.getElementById('long_news').style.display='none'; document.getElementById('short_news').style.display='block'; return false;" class="btn btn--primary">Show less</a>
 </div>
