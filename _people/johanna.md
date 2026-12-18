@@ -6,5 +6,5 @@ role: "PhD student"
 pronouns: "she/her"
 programme: "Atmospheric, Oceanic and Planetary Physics"
 status: "active"
-image_path: "/assets/images/headshots/johanna_gring.JPG"
+image_path: "/assets/images/headshots/johanna.JPG"
 ---
