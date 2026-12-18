@@ -8,7 +8,7 @@ Required Keywords:
 - `pub_id`: String to identify person in the bibliography
 - `role`: Person's role in the group listed in the People page 
 - `status`: *active* or *alumn*
-- `sort_display`: order to display person on the People page (highers to lowest), leave out for alphabetic
+- `programme`: which Masters/PhD programme you're in, which other institution you're affiliated with
 - `image_path`: Person's image. Should be square. Can use otter image.
 
 Optional Keywords:
@@ -18,14 +18,14 @@ Optional Keywords:
 Example:
 ```
 ---
-lastname: "Sonnewald"
-firstname: "Maike"
-pub_id: "M Sonnewald"
-role: "Group Leader"
+lastname: "Elephant"
+firstname: "Baby"
+pub_id: "B Elephant"
+role: "Student"
 status: "active"
 pronouns: "she/her"
-sort_display: 4
-image_path: /assets/images/profile-maike.jpg
-website: "https://www.msonnewald.com/"
+programme: Intelligent Earth CDT
+image_path: /assets/images/headshots/baby_elephant.png
+website: "https://www.babyelephant.org"
 ---
 ```
